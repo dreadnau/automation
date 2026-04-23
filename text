@@ -1,0 +1,7 @@
+XPATH_FIT_SCREEN = '//*[@id="CallFormPanel_splitImage_CallToolPanel_rc_T0G3I1"]'
+# "Next Page" button
+
+
+# Page counter  e.g. "1 of 10"
+
+# The scanned document image element inside the viewer
